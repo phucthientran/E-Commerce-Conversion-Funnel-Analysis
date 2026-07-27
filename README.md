@@ -70,8 +70,6 @@ The overall visitor-to-purchase conversion rate was **16.5%**.
 
 The largest drop-off occurred between **page view and add to cart**, where **68.8% of visitors** left without adding a product to their cart.
 
-![Funnel conversion results](images/funnel_conversion_rates.png)
-
 ### 2. Traffic Source Performance
 
 | Traffic Source | Visitors | Carts | Purchases | Cart Conversion Rate | Purchase Conversion Rate |
@@ -84,8 +82,6 @@ The largest drop-off occurred between **page view and add to cart**, where **68.
 - **Email** was the most efficient channel, with the highest purchase conversion rate at **33.9%**.
 - **Organic** generated the largest purchase volume, with **300 purchases**.
 - **Social** attracted 1,261 visitors but produced the lowest purchase conversion rate at **6.7%**.
-
-![Traffic source results](images/traffic_source_performance.png)
 
 ### 3. Conversion Time and Revenue
 
@@ -165,13 +161,8 @@ ecommerce-sales-funnel-analysis/
 ├── data/
 │   └── user_events.csv
 ├── sql/
-│   └── sales_funnel_analysis.sql
-└── images/
-    ├── funnel_stage_counts.png
-    ├── funnel_conversion_rates.png
-    ├── traffic_source_performance.png
-    ├── conversion_time.png
-    └── revenue_metrics.png
+    └── sales_funnel_analysis.sql
+
 ```
 
 ## How to Run the Project in BigQuery
